@@ -261,7 +261,7 @@ void Settings::load()
 
 QString Settings::ttdir()
 {
-    return QDir::homePath() + QDir::separator() + "TomTom MySports";
+    return QDir::homePath() + QDir::separator() + "TomTom Sports";
 }
 
 void Settings::saveQuickFix()

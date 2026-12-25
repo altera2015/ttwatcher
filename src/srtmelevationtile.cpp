@@ -2,6 +2,7 @@
 #include <QDebug>
 #include <QFileInfo>
 #include <QtEndian>
+#include <cmath>
 
 // http://dds.cr.usgs.gov/srtm/version2_1/Documentation/SRTM_Topo.pdf
 // http://gis.stackexchange.com/questions/43743/how-to-extract-elevation-from-hgt-file
